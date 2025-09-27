@@ -3,24 +3,9 @@
 This container includes a variety of tools for network debugging and troubleshooting.  
 Here’s a reference with useful options and examples.
 
-## Tools
-
-This container bundles existing open-source tools for network debugging:
- 
-- [curl](https://curl.se/)  
-- [bind-tools (dig, nslookup)](https://www.isc.org/bind/)  
-- [iputils (ping)](https://github.com/iputils/iputils)  
-- [netcat-openbsd](https://github.com/openbsd/src/tree/master/usr.bin/nc)  
-- [tcpdump](https://www.tcpdump.org/)  
-- [nmap](https://nmap.org/)  
-- [traceroute](http://traceroute.sourceforge.net/)  
-- [busybox-extras](https://busybox.net/)  
-- [iperf3](https://software.es.net/iperf/)  
-- [mtr](https://www.bitwizard.nl/mtr/)  
-- [socat](http://www.dest-unreach.org/socat/)  
-- [jq](https://stedolan.github.io/jq/)  
-
-**Note:** I did not develop these tools. This project only provides a convenient container image that includes them for debugging purposes.
+> Disclaimer: All tools included in this container are existing open-source projects.  
+> This cheat sheet only demonstrates how to use them inside the `net-debug` image.  
+> Links to the respective upstream projects are provided below.
 
 ---
 
@@ -161,3 +146,19 @@ This container bundles existing open-source tools for network debugging:
   jq '.[] | {name, id}' data.json
   ```
 
+## Tools
+
+This container bundles existing open-source tools for network debugging:
+ 
+- [curl](https://curl.se/)  
+- [bind-tools (dig, nslookup)](https://www.isc.org/bind/)  
+- [iputils (ping)](https://github.com/iputils/iputils)  
+- [netcat-openbsd](https://github.com/openbsd/src/tree/master/usr.bin/nc)  
+- [tcpdump](https://www.tcpdump.org/)  
+- [nmap](https://nmap.org/)  
+- [traceroute](http://traceroute.sourceforge.net/)  
+- [busybox-extras](https://busybox.net/)  
+- [iperf3](https://software.es.net/iperf/)  
+- [mtr](https://www.bitwizard.nl/mtr/)  
+- [socat](http://www.dest-unreach.org/socat/)  
+- [jq](https://stedolan.github.io/jq/)  
